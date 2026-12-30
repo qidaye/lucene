@@ -1,0 +1,19 @@
+lucene/CHANGES.txt
+  s_6afb8e7bf61a3c::t_882edcd2bfd506 768-771
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "04c316fd8647d5fbd48fa56433e8ed0058af4bb6",
+  "prompts": {},
+  "sessions": {
+    "s_6afb8e7bf61a3c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2074c662-dea6-4747-8567-2c68f1cc5d48",
+        "model": "unknown"
+      },
+      "human_author": "Jianliang Qi <jianliang5669@gmail.com>"
+    }
+  }
+}
