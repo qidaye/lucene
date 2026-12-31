@@ -1,0 +1,19 @@
+lucene/core/src/test/org/apache/lucene/util/TestLongBitSet.java
+  s_1c12286e14fd0f::t_d2ce76f2397821 367-388
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "e9cb9dfef9138c17533eb73ac04ee98b3b343b40",
+  "prompts": {},
+  "sessions": {
+    "s_1c12286e14fd0f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "deda8395-505b-43c4-b912-f2a973194528",
+        "model": "unknown"
+      },
+      "human_author": "Jianliang Qi <jianliang5669@gmail.com>"
+    }
+  }
+}
